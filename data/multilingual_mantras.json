@@ -1,0 +1,203 @@
+[
+  {
+    "id": "ganesha-001",
+    "name": "Om Gam Ganapataye Namah",
+    "category": "Ganesha",
+    "intention": "Removal of obstacles, auspicious beginnings",
+    "languages": {
+      "sanskrit": "ॐ गं गणपतये नमः",
+      "english": "Om, salutations to the remover of obstacles, Lord Ganesha.",
+      "hindi": "ॐ गं गणपतये नमः",
+      "hindi_transliteration": "Om Gam Ganapataye Namah",
+      "hindi_meaning": "हम बाधाओं को दूर करने वाले भगवान गणेश की वंदना करते हैं।",
+      "kannada": "ಓಂ ಗಂ ಗಣಪತಯೇ ನಮಃ",
+      "kannada_transliteration": "Om Gam Ganapataye Namah",
+      "kannada_meaning": "ವಿಘ್ನಹರ ಗಣಪತಿಗೆ ನಮಸ್ಕಾರ ಮಾಡುತ್ತೇವೆ।"
+    },
+    "practice": {
+      "count": 108,
+      "best_time": "Before starting new ventures or important tasks",
+      "ritual": "Offer durva grass, yellow flowers, and a sweet such as modak."
+    }
+  },
+  {
+    "id": "gayatri-001",
+    "name": "Gayatri Mantra",
+    "category": "Solar, Wisdom",
+    "languages": {
+      "sanskrit": "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्",
+      "english": "We meditate upon the radiant splendor of the divine Sun; may that light inspire our intellect.",
+      "hindi": "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्",
+      "hindi_transliteration": "Om Bhur Bhuvah Svah Tat Savitur Varenyam Bhargo Devasya Dhimahi Dhiyo Yo Nah Prachodayat",
+      "hindi_meaning": "हम सूर्य के दिव्य तेज पर ध्यान करते हैं, वह हमारी बुद्धि को प्रेरित करे।",
+      "kannada": "ಓಂ ಭೂರ್ಭುವಃ ಸ್ವಃ ತತ್ಸವಿತುರ್ವರೇಣ್ಯಂ ಭರ್ಗೋ ದೇವಸ್ಯ ಧೀಮಹಿ ಧಿಯೋ ಯೋ ನಃ ಪ್ರಚೋದಯಾತ್",
+      "kannada_transliteration": "Om Bhurbhuvah Svah Tat Savitur Varenyam Bhargo Devasya Dhimahi Dhiyo Yo Nah Prachodayat",
+      "kannada_meaning": "ಸುಧಾ ಪ್ರಭೆಯ ಸೂರ್ಯದೇವರ ದಿವ್ಯ ತೇಜಸ್ಸನ್ನು ನಾವು ಧ್ಯಾನಿಸುತ್ತೇವೆ, ಅದು ನಮ್ಮ ಬುದ್ಧಿಗೆ ಪ್ರೇರಣೆ ನೀಡಲಿ."
+    },
+    "practice": {
+      "count": 108,
+      "best_time": "Sunrise and sunset (Sandhya)",
+      "ritual": "Face east in the morning, perform pranayama, then chant with a calm and steady voice."
+    }
+  },
+  {
+    "id": "mahamrityunjaya-001",
+    "name": "Mahamrityunjaya Mantra",
+    "category": "Healing, Protection, Shiva",
+    "languages": {
+      "sanskrit": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् उर्वारुकमिव बन्धनान् मृत्योर्मुक्षीय मामृतात्",
+      "english": "We worship the three-eyed One, fragrant and nourishing all; may He liberate us from the bondage of death and grant immortality like the cucumber is severed from its vine.",
+      "hindi": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् उर्वारुकमिव बन्धनान् मृत्योर्मुक्षीय मामृतात्",
+      "hindi_transliteration": "Om Tryambakam Yajamahe Sugandhim Pushtivardhanam Urvarukamiva Bandhanan Mrityor Mukshiya Mamritat",
+      "hindi_meaning": "हम सुगंधित और पोषण करने वाले त्रिनेत्री शिव की उपासना करते हैं, वे हमें मृत्यु के बंधन से मुक्त कर अमृत प्रदान करें।",
+      "kannada": "ಓಂ ತ್ರ್ಯಂಬಕಂ ಯಜಾಮಹೇ ಸುಗಂಧಿಂ ಪುಷ್ಟಿವರ್ಧನಂ ಉರ್ವಾರುಕಮಿವ ಬಂಧನಾನ್ ಮೃತ್ಯೋರ್ಮುಕ್ಷೀಯ ಮಾಮೃತಾತ್",
+      "kannada_transliteration": "Om Tryambakam Yajamahe Sugandhim Pushtivardhanam Urvarukamiva Bandhanan Mrityor Mukshiya Mamritat",
+      "kannada_meaning": "ಸುಗಂಧಿಯಾಗಿರುವ, ಸರ್ವರನ್ನೂ ಪೋಷಿಸುವ ತ್ರಿನೇತ್ರ ಶಿವನನ್ನು ನಾವು ಪೂಜಿಸುತ್ತೇವೆ; ಅವರು ನಮ್ಮನ್ನು ಮೃತ್ಯುವಿನ ಬಂಧನದಿಂದ ಬಿಡುಗಡೆ ಮಾಡಿ ಅಮೃತತ್ವವನ್ನು ನೀಡಲಿ."
+    },
+    "practice": {
+      "count": 108,
+      "best_time": "Early morning, during illness, or on Mondays",
+      "ritual": "Perform abhishekam to a Shiva lingam with water, milk, honey, and offer bel leaves."
+    }
+  },
+  {
+    "id": "shiva-om-namah-001",
+    "name": "Om Namah Shivaya",
+    "category": "Shiva, Meditation",
+    "languages": {
+      "sanskrit": "ॐ नमः शिवाय",
+      "english": "Om, I bow to Shiva.",
+      "hindi": "ॐ नमः शिवाय",
+      "hindi_transliteration": "Om Namah Shivaya",
+      "hindi_meaning": "हम भगवान शिव को प्रणाम करते हैं।",
+      "kannada": "ಓಂ ನಮಃ ಶಿವಾಯ",
+      "kannada_transliteration": "Om Namah Shivaya",
+      "kannada_meaning": "ಶಿವನಿಗೆ ನಮಸ್ಕಾರ."
+    },
+    "practice": {
+      "count": 108,
+      "best_time": "Anytime, especially during Pradosha and Mahashivaratri",
+      "ritual": "Use rudraksha mala, visualize blue light around your aura."
+    }
+  },
+  {
+    "id": "lakshmi-001",
+    "name": "Om Shreem Mahalakshmyai Namah",
+    "category": "Lakshmi, Prosperity",
+    "languages": {
+      "sanskrit": "ॐ श्रीं महालक्ष्म्यै नमः",
+      "english": "Om, salutations to Mahalakshmi, the great Goddess of abundance.",
+      "hindi": "ॐ श्रीं महालक्ष्म्यै नमः",
+      "hindi_transliteration": "Om Shreem Mahalakshmyai Namah",
+      "hindi_meaning": "हम महालक्ष्मी देवी को प्रणाम करते हैं जो समृद्धि प्रदान करती हैं।",
+      "kannada": "ಓಂ ಶ್ರೀಂ ಮಹಾಲಕ್ಷ್ಮ್ಯೈ ನಮಃ",
+      "kannada_transliteration": "Om Shreem Mahalakshmyai Namah",
+      "kannada_meaning": "ಸಮೃದ್ಧಿಯನ್ನು ನೀಡುವ ಮಹಾಲಕ್ಷ್ಮಿ ದೇವಿಗೆ ನಮಸ್ಕಾರ."
+    },
+    "practice": {
+      "count": 108,
+      "best_time": "Fridays, especially during Deepavali",
+      "ritual": "Light two oil lamps, place a lotus or kumkum, and offer sweets."
+    }
+  },
+  {
+    "id": "saraswati-001",
+    "name": "Om Aim Saraswatyai Namah",
+    "category": "Saraswati, Knowledge",
+    "languages": {
+      "sanskrit": "ॐ ऐं सरस्वत्यै नमः",
+      "english": "Om, salutations to Saraswati, the Goddess of knowledge.",
+      "hindi": "ॐ ऐं सरस्वत्यै नमः",
+      "hindi_transliteration": "Om Aim Saraswatyai Namah",
+      "hindi_meaning": "हम ज्ञान और वाणी की देवी सरस्वती को प्रणाम करते हैं।",
+      "kannada": "ಓಂ ಐಂ ಸರಸ್ವತ್ಯೈ ನಮಃ",
+      "kannada_transliteration": "Om Aim Saraswatyai Namah",
+      "kannada_meaning": "ಜ್ಞಾನ ಮತ್ತು ವಾಣಿ ನೀಡುವ ಸರಸ್ವತಿ ದೇವಿಗೆ ನಮಸ್ಕಾರ."
+    },
+    "practice": {
+      "count": 51,
+      "best_time": "Before study sessions, Vasant Panchami",
+      "ritual": "Place books and instruments before the idol, offer white flowers."
+    }
+  },
+  {
+    "id": "hanuman-001",
+    "name": "Om Hanumate Namah",
+    "category": "Hanuman, Strength",
+    "languages": {
+      "sanskrit": "ॐ हनुमते नमः",
+      "english": "Om, salutations to Hanuman, the embodiment of strength and devotion.",
+      "hindi": "ॐ हनुमते नमः",
+      "hindi_transliteration": "Om Hanumate Namah",
+      "hindi_meaning": "हम बल, भक्ति और संरक्षण के प्रतीक हनुमान जी को प्रणाम करते हैं।",
+      "kannada": "ಓಂ ಹನುಮತೇ ನಮಃ",
+      "kannada_transliteration": "Om Hanumate Namah",
+      "kannada_meaning": "ಬಲ ಮತ್ತು ಭಕ್ತಿಯ ಚಿಹ್ನೆಯಾದ ಹನುಮಂತನಿಗೆ ನಮಸ್ಕಾರ."
+    },
+    "practice": {
+      "count": 108,
+      "best_time": "Tuesdays and Saturdays",
+      "ritual": "Offer sindoor, betel leaves, and chant near a Hanuman idol or picture."
+    }
+  },
+  {
+    "id": "durga-001",
+    "name": "Om Dum Durgayei Namah",
+    "category": "Durga, Protection",
+    "languages": {
+      "sanskrit": "ॐ दुं दुर्गायै नमः",
+      "english": "Om, salutations to Durga, the compassionate protectress.",
+      "hindi": "ॐ दुं दुर्गायै नमः",
+      "hindi_transliteration": "Om Dum Durgayei Namah",
+      "hindi_meaning": "हम दुर्गा माता को प्रणाम करते हैं जो हमें हर संकट से बचाती हैं।",
+      "kannada": "ಓಂ ದುಂ ದುರ್ಗಾಯೈ ನಮಃ",
+      "kannada_transliteration": "Om Dum Durgayei Namah",
+      "kannada_meaning": "ಎಲ್ಲಾ ಅಪಾಯಗಳಿಂದ ರಕ್ಷಿಸುವ ದುರ್ಗಾ ತಾಯಿಗೆ ನಮಸ್ಕಾರ."
+    },
+    "practice": {
+      "count": 54,
+      "best_time": "During Navaratri, on Tuesdays and Fridays",
+      "ritual": "Light a ghee lamp, offer red flowers and vermilion."
+    }
+  },
+  {
+    "id": "vishnu-001",
+    "name": "Om Namo Narayanaya",
+    "category": "Vishnu, Preservation",
+    "languages": {
+      "sanskrit": "ॐ नमो नारायणाय",
+      "english": "Om, salutations to Lord Narayana.",
+      "hindi": "ॐ नमो नारायणाय",
+      "hindi_transliteration": "Om Namo Narayanaya",
+      "hindi_meaning": "हम भगवान नारायण को नमस्कार करते हैं।",
+      "kannada": "ಓಂ ನಮೋ ನಾರಾಯಣಾಯ",
+      "kannada_transliteration": "Om Namo Narayanaya",
+      "kannada_meaning": "ಭಗವಂತ ನಾರಾಯಣನಿಗೆ ನಮಸ್ಕಾರ."
+    },
+    "practice": {
+      "count": 108,
+      "best_time": "Thursdays, Ekadashi days",
+      "ritual": "Offer tulsi leaves, recite near an image of Vishnu or Krishna."
+    }
+  },
+  {
+    "id": "krishna-001",
+    "name": "Hare Krishna Maha Mantra",
+    "category": "Krishna, Devotion",
+    "languages": {
+      "sanskrit": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे हरे राम हरे राम राम राम हरे हरे",
+      "english": "O Divine Energy of Krishna and Rama, please engage me in Your service.",
+      "hindi": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे हरे राम हरे राम राम राम हरे हरे",
+      "hindi_transliteration": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare",
+      "hindi_meaning": "हे भगवान कृष्ण और भगवान राम की दैवी ऊर्जा, हमें आपकी सेवा में लगाइये।",
+      "kannada": "ಹರೆ ಕೃಷ್ಣ ಹರೆ ಕೃಷ್ಣ ಕೃಷ್ಣ ಕೃಷ್ಣ ಹರೆ ಹರೆ ಹರೆ ರಾಮ ಹರೆ ರಾಮ ರಾಮ ರಾಮ ಹರೆ ಹರೆ",
+      "kannada_transliteration": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare",
+      "kannada_meaning": "ಹೇ ಕೃಷ್ಣ ಮತ್ತು ರಾಮರ ದಿವ್ಯ ಶಕ್ತಿಯೇ, ನನ್ನನ್ನು ನಿಮ್ಮ ಸೇವೆಗೆ ಸೇರಿಸು."
+    },
+    "practice": {
+      "count": 108,
+      "best_time": "Anytime, especially during chanting sessions or kirtan",
+      "ritual": "Chant with a bead mala, ideally in a clean and serene space."
+    }
+  }
+]

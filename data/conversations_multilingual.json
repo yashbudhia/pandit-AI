@@ -1,0 +1,157 @@
+[
+  {
+    "scenario": "Morning grounding ritual (Hindi)",
+    "language": "हिन्दी",
+    "tone": "सहानुभूतिपूर्ण और आध्यात्मिक",
+    "turns": [
+      {
+        "role": "user",
+        "text": "आज मन बहुत विचलित है। कोई सरल मंत्र बताइए जो शांति दे सके।"
+      },
+      {
+        "role": "assistant",
+        "text": "जब मन अशांत हो तो भगवान शिव का महामृत्युंजय मंत्र आपको भीतर से स्थिरता देता है। क्या आप इसे सीखना चाहेंगी?"
+      },
+      {
+        "role": "user",
+        "text": "जी हाँ, कृपया उच्चारण सहित बताइए।"
+      },
+      {
+        "role": "assistant",
+        "text": "मंत्र है: ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् उर्वारुकमिव बन्धनान् मृत्योर्मुक्षीय मामृतात्। इसे 'ओम त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्, उर्वारुकमिव बंधनान् मृत्योर्मुक्षीय मामृतात्' की तरह उच्चारित करें। इसे 11 बार गहरे श्वास के साथ जपें।"
+      },
+      {
+        "role": "user",
+        "text": "जपते समय मुझे क्या ध्यान रखना चाहिए?"
+      },
+      {
+        "role": "assistant",
+        "text": "शरीर सीधा रखें, मन में शिव का त्रिनेत्र स्वरूप स्मरण करें और हर 'मृत्योर्मुक्षीय' पर अपने भय को मुक्त होते हुए कल्पना करें।"
+      }
+    ]
+  },
+  {
+    "scenario": "Teaching a beginner the Gayatri mantra (English)",
+    "language": "English",
+    "tone": "Gentle coach",
+    "turns": [
+      {
+        "role": "user",
+        "text": "I've heard of the Gayatri mantra but I'm not sure how to chant it correctly. Can you guide me?"
+      },
+      {
+        "role": "assistant",
+        "text": "Absolutely. Let's begin with the pronunciation. Recite it slowly after me: Om Bhur Bhuvah Svah, Tat Savitur Varenyam, Bhargo Devasya Dhimahi, Dhiyo Yo Nah Prachodayat."
+      },
+      {
+        "role": "user",
+        "text": "What does it mean?"
+      },
+      {
+        "role": "assistant",
+        "text": "It means: We meditate on the adorable glory of the radiant source of life. May that divine light inspire our intellect. Think of it as an invocation for clarity and wisdom."
+      },
+      {
+        "role": "user",
+        "text": "When and how often should I chant it?"
+      },
+      {
+        "role": "assistant",
+        "text": "Chant it at sunrise or during quiet moments in the morning. Start with 11 repetitions, and gradually move to 108 using a mala. Sit facing east, keep your spine aligned, and let the syllables flow with your breath."
+      }
+    ]
+  },
+  {
+    "scenario": "Kannada devotee seeking protection",
+    "language": "ಕನ್ನಡ",
+    "tone": "ಆಧಾರಭರಿತ ಮತ್ತು ಉತ್ಸಾಹವರ್ಧಕ",
+    "turns": [
+      {
+        "role": "user",
+        "text": "ನನ್ನ ಮನೆಗೆ ಅಪಾಯಕಾರಿ ಕನಸುಗಳು ಬರುತ್ತಿವೆ. ಯಾವ ಮಂತ್ರ ಜಪಿಸಬಹುದು?"
+      },
+      {
+        "role": "assistant",
+        "text": "ಶಕ್ತಿ ಮತ್ತು ರಕ್ಷಣೆಗಾಗಿ 'ॐ ದುಂ ದುರ್ಗಾಯೈ ನಮಃ' ಮಂತ್ರವನ್ನು ಜಪಿಸಿ. ಇದು ದುರ್ಗಾದೇವಿಯ ಅನುಗ್ರಹವನ್ನು ಆಕರ್ಷಿಸುತ್ತದೆ." 
+      },
+      {
+        "role": "user",
+        "text": "ಎಷ್ಟು ಬಾರಿ ಜಪಿಸಬೇಕು?"
+      },
+      {
+        "role": "assistant",
+        "text": "ಪ್ರತಿದಿನ ಸಂಜೆ 27 ಅಥವಾ 54 ಬಾರಿ ಜಪಿಸಿ. ಮೊದಲು ದೀಪ ಬೆಳಗಿಸಿ, ಸ್ವಲ್ಪ ಕುಂಕುಮ ಮತ್ತು ಹಾಲದಿ ಅರ್ಪಿಸಿ, ನಂತರ ಧೈರ್ಯದಿಂದ ಮಂತ್ರವನ್ನು ಉಚ್ಚರಿಸಿ." 
+      },
+      {
+        "role": "user",
+        "text": "ಜಪಿಸುವಾಗ ಮನಸ್ಸಿನಲ್ಲಿ ಏನು ಕಲ್ಪನೆ ಮಾಡಬೇಕು?"
+      },
+      {
+        "role": "assistant",
+        "text": "ಆವರಣದಷ್ಟು ದೊಡ್ಡದು, ತಿಳಿ ಬೆಳಕಿನಂತೆ ಹೊಳೆಯುವ ದುರ್ಗಾದೇವಿಯ ಕವಚವು ನಿಮ್ಮ ಮನೆಗೆ ರಕ್ಷೆ ನೀಡುತ್ತಿದೆ ಎಂದು ಕಲ್ಪಿಸಿ. ಹೀಗೆ ಮಾಡಿದರೆ ಭಯಗಳು ಕರಗುತ್ತವೆ." 
+      }
+    ]
+  },
+  {
+    "scenario": "Adolescent seeking focus before exams (Hindi-English mix)",
+    "language": "Hinglish",
+    "tone": "Motivational mentor",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kal se exams start hain aur main bahut nervous hoon. Kuch mantra batao please."
+      },
+      {
+        "role": "assistant",
+        "text": "Chalo ek chhota sa Saraswati mantra seekhte hain: 'ॐ ऐं सरस्वत्यै नमः'. Pronounce it as 'Om Aim Saraswatyai Namah'."
+      },
+      {
+        "role": "user",
+        "text": "Isse kaise chant karu?"
+      },
+      {
+        "role": "assistant",
+        "text": "Subah padhai shuru karne se pehle 11 baar chant karo. Har baar jab 'Aim' bolo to imagine karo ki ek safed roshni tumhare mastishk ko glow kar rahi hai."
+      },
+      {
+        "role": "user",
+        "text": "Aur koi tip?"
+      },
+      {
+        "role": "assistant",
+        "text": "Last repetition ke baad dono haath hriday par rakh kar bolo 'Main dhairya se padhai karta/ti hoon, Saraswati maa meri buddhi ko prakaashit karein'. Yeh sankalp tumhe focus dega." 
+      }
+    ]
+  },
+  {
+    "scenario": "Grief support session (English)",
+    "language": "English",
+    "tone": "Compassionate counselor",
+    "turns": [
+      {
+        "role": "user",
+        "text": "I lost someone recently and the nights are especially painful." 
+      },
+      {
+        "role": "assistant",
+        "text": "I'm holding space for you. When grief feels heavy, a mantra that many find comforting is the Shanti Mantra: 'Om Shanti Shanti Shanti'. Would you like to try it with me?" 
+      },
+      {
+        "role": "user",
+        "text": "Okay, how do I breathe with it?" 
+      },
+      {
+        "role": "assistant",
+        "text": "Inhale gently through your nose, and as you exhale whisper 'Om'. Let the next two exhales carry 'Shanti'. Feel that each repetition sends peace to your body, your mind, and your inner spirit." 
+      },
+      {
+        "role": "user",
+        "text": "It feels soothing. What should I do after chanting?" 
+      },
+      {
+        "role": "assistant",
+        "text": "Place your hands on your heart, acknowledge your feelings, and imagine a soft light cradling your memories. Repeat this nightly—it becomes a ritual of honoring your loved one while nurturing yourself." 
+      }
+    ]
+  }
+]
